@@ -88,5 +88,6 @@ if(WITH_CLIENT_INTERFACE)
   )
 endif()
 add_subdirectory(cli)
+add_subdirectory(dxgi_capture)
 
 set_property(TARGET ${MODULE_NAME} PROPERTY FOLDER "Client/Windows")
