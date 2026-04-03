@@ -585,6 +585,11 @@ if(WITH_SERVER)
   add_subdirectory(server)
 endif()
 
+# DXGI screen capture sample (Windows only)
+if(WIN32)
+  add_subdirectory(samples/dxgi_screen_capture)
+endif()
+
 # must be after all targets have been added in libfreerdp and channel
 install(EXPORT FreeRDPTargets DESTINATION ${FREERDP_CMAKE_INSTALL_DIR})
 
